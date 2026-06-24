@@ -1,0 +1,9 @@
+.DS_Store
+*.asv
+*.mat
+slprj/
+codegen/
+
+# 长时间运行后生成的中间优化产物，体量大且可复现，不入库
+results/metrics/best_k_matrix_gen*.xlsx
+results/metrics/fitness_log_gen*.xlsx

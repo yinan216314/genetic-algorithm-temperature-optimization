@@ -1,0 +1,4 @@
+# 本项目核心代码使用 MATLAB 实现，无 Python 依赖。
+# 运行环境：MATLAB R2020b 及以上。
+# optimize_ga.m 额外依赖 Image Processing Toolbox（bwlabel）；
+# volume_to_point_optimization.m 为无工具箱依赖的等价实现，可在基础 MATLAB 中运行。
